@@ -2184,3 +2184,9 @@ html.js-anim .dvf-svg.is-in .row:nth-of-type(5) { transition-delay: 0.32s; }
 .kv-index strong { color: var(--ink); }
 @media (max-width: 640px) { .kv-index { grid-template-columns: minmax(0, 1fr); } .kv-fig { flex-basis: 100%; } }
 @media (min-width: 900px) { .cs-section > .grid > .cs-section__body > .kv-h { grid-column: 2; } }
+
+/* Kova demos: spacing around the interactive blocks */
+.kv-demo { margin-top: 1.5rem; }
+.kv-demo:empty { min-height: 8rem; }
+.kv-caption { margin-top: 0.85rem; font-size: 0.8125rem; line-height: 1.5; color: var(--muted); }
+.kv-demo--hero { margin-top: 0; }

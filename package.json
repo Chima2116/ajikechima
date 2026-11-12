@@ -6,9 +6,11 @@
   "description": "New interactive UI for the portfolio, built with Halaska UI. The portfolio site itself lives in site/ (plain HTML, CSS and JS).",
   "scripts": {
     "ui": "vite --open /ui.html",
-    "ui:build": "vite build && mv site/assistant/ui.html site/assistant/index.html"
+    "ui:build": "vite build && mv site/assistant/ui.html site/assistant/index.html",
+    "kova:build": "vite build -c vite.kova.config.js"
   },
   "dependencies": {
+    "motion": "^14.12.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
