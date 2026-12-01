@@ -3,5 +3,13 @@
   "framework": null,
   "buildCommand": "",
   "installCommand": "",
-  "outputDirectory": "site"
+  "outputDirectory": "site",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.ajikechima.xyz" }],
+      "destination": "https://ajikechima.xyz/:path*",
+      "permanent": true
+    }
+  ]
 }
