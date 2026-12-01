@@ -6,6 +6,12 @@
   "outputDirectory": "site",
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.ajikechima.xyz" }],
+      "destination": "https://ajikechima.xyz/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.ajikechima.xyz" }],
       "destination": "https://ajikechima.xyz/:path*",
